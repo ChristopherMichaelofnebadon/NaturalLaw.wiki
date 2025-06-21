@@ -5,7 +5,7 @@ A place to branch from,
 
 
 Other roots - Google, 
-<table width="100%" style="width: 100%; border: 2px solid black;">
+<table width="100px" >
   <colgroup>
     <col style="width: 50%;">
     <col style="width: 50%;">
