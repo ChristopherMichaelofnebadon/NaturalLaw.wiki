@@ -1,4 +1,13 @@
-Welcome to the NaturalLaw wiki!
+Welcome to the Natural Law wiki!
+
+Other roots - Google, 
+
+
+
+GIT clone - 
+
+
+
 
  
 [Go to the Website](https://christophermichaelofnebadon.github.io/NaturalLaw/)
