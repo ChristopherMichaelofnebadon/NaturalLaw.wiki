@@ -17,7 +17,7 @@ GIT clone repo instructions -
  
 <table style="width: 100%; border: 2px solid black;">
   <tr>
-    <td>Left</td>
+    <td  style="width: 50%;">Left</td>
     <td>Right</td>
   </tr>
 </table>
