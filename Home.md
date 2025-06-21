@@ -15,7 +15,7 @@ GIT clone repo instructions -
 | Row 1    | Data 1   |
 | Row 2    | Data 2   |
  
-<table style="width: 100%; border: 1px solid black;">
+<table style="width: 100%; border: 2px solid black;">
   <tr>
     <td>Left</td>
     <td>Right</td>
