@@ -15,12 +15,14 @@ GIT clone repo instructions -
 | Row 1    | Data 1   |
 | Row 2    | Data 2   |
  
-<table style="width: 100%; border: 2px solid black;">
-  <tr>
-    <td  style="width: 50%;">Left</td>
-    <td>Right</td>
-  </tr>
-</table>
+<div style="width: 100%;">
+  <table style="width: 100%; border: 2px solid black;">
+    <tr>
+      <td style="width: 50%;">Left</td>
+      <td>Right</td>
+    </tr>
+  </table>
+</div>
 
 [Go to the Website REPO](https://christophermichaelofnebadon.github.io/NaturalLaw/)
 
