@@ -5,6 +5,16 @@ A place to branch from,
 
 
 Other roots - Google, 
+<table style="width: 100%; border: 2px solid black;">
+  <colgroup>
+    <col style="width: 50%;">
+    <col style="width: 50%;">
+  </colgroup>
+  <tr>
+    <td>Left</td>
+    <td>Right</td>
+  </tr>
+</table>
 
 
 
