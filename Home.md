@@ -15,6 +15,13 @@ GIT clone repo instructions -
 | Row 1    | Data 1   |
 | Row 2    | Data 2   |
  
+<table>
+  <tr>
+    <td>Left</td>
+    <td>Right</td>
+  </tr>
+</table>
+
 [Go to the Website REPO](https://christophermichaelofnebadon.github.io/NaturalLaw/)
 
 
