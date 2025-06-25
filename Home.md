@@ -14,17 +14,8 @@ https://github.com/ChristopherMichaelofnebadon/NaturalLaw/blob/main/onepagers/on
 
 GIT clone repo instructions -   
 
-<table width="100px" >
-  <colgroup>
-    <col style="width: 50%;">
-    <col style="width: 50%;">
-  </colgroup>
-  <tr>    <td>Left</td>    <td>Right</td>  </tr>
-</table>
 
 
-
-GIT clone repo instructions -   
 
 | Header 1 | Header 2 |
 |----------|----------|
