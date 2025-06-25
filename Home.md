@@ -36,4 +36,6 @@ GIT clone repo instructions -
 [Go to the Website REPO](https://christophermichaelofnebadon.github.io/NaturalLaw/)
 
 
+[github pages](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/settings/pages)
+
 https://github.com/ChristopherMichaelofnebadon/NaturalLaw/blob/main/onepagers/one%20pager%20Mark%20Carney.pdf
