@@ -1,4 +1,3 @@
-test
 My friends, neighbours, and fellow beneficiaries of this land,
 We come to you today not out of anger, but out of a deep sense of duty. For years, we have watched the standard of living in New Brunswick erode. Housing costs have soared, grocery bills have doubled, power rates rise year after year, and taxes are levied on families who are already struggling to keep the lights on and food on the table.
 
