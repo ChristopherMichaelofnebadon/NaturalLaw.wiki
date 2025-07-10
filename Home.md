@@ -15,7 +15,7 @@ https://github.com/ChristopherMichaelofnebadon/NaturalLaw/blob/main/onepagers/on
 GIT clone repo instructions -   
 
 
-
+[Adiepage](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/adie-adiehome)
 
 | Header 1 | Header 2 |
 |----------|----------|
