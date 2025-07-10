@@ -3,7 +3,7 @@ We come to you today not out of anger, but out of a deep sense of duty. For year
 
 Meanwhile, our government, our trustees, continue to operate in secrecy, selling off our rights, data, and sovereignty to third-party corporate interests and NGOs, often with little to no public consultation or understanding.
 
-THE EVIDENCE IS CLEAR
+**THE EVIDENCE IS CLEAR**
 We have spent the past 5 years gathering, organizing, and cross-referencing documented evidence showing:
 
 1. SYSTEMATIC ECONOMIC HARM
