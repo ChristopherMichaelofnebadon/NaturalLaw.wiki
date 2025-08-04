@@ -7,6 +7,7 @@ A place to branch from,
 
 [Go to the Website REPO](https://christophermichaelofnebadon.github.io/NaturalLaw/)
 
+[Check out the task board](https://github.com/users/ChristopherMichaelofnebadon/projects/2)
 
 
 [Adiepage](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/adie-adiehome)
