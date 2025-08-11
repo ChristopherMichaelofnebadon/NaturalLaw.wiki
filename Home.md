@@ -3,7 +3,7 @@ Welcome to the Natural Law wiki!
 This is my starting point, other people can have similar starting points 
 A place to branch from,  
 
-
+[THE PLAN](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/NLPlan)
 
 [Go to the Website REPO](https://christophermichaelofnebadon.github.io/NaturalLaw/)
 
