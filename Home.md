@@ -1,13 +1,14 @@
-Welcome to the Natural Law wiki!
+Welcome to the Natural Law wiki!   A portal/hub to link out from. 
 
-Try making a page, or uploading a file.
-
-
-
-This is my starting point, other people can have similar starting points 
+Try making a page, or uploading a file.  I (Chris) am available to discuss the "how to" of it all.
 
 
-A place to branch from , Click on links below on on the side nav.  
+
+This is my starting point, other people can have similar starting points...
+
+
+Click on links below on on the side nav.  
+
 
 [Calendar](https://calendar.google.com/calendar/u/0/r/month/2025/10/1?cid=MjA2ZGZkNmNkNWY0NTdiMDE2OWYxODg0ZWU4NzdkNzNjMTZhYTQ2NTg0OThjNjRkMWUyYjY4OTQ5Yzk5ZTJmNkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
 
