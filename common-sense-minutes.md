@@ -4,7 +4,7 @@ Here are the **minutes of your meeting** in clean format:
 
 ## Meeting Minutes
 
-**Date:** \[Not specified]
+**Date:** \aug21 - 11am ]
 **Attendees:** Chris, Annette
 
 ### Key Points
@@ -43,8 +43,4 @@ Here are the **minutes of your meeting** in clean format:
      * How-to guide (first priority: collaboration setup & recovery).
    * Minutes of this meeting may also be added to the page.
 
-### Notes
-
-* Annette temporarily left and rejoined the call.
-* Screen sharing was not visible to Annette by the end.
 
