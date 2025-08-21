@@ -1,3 +1,6 @@
+[Climate notebook](https://notebooklm.google.com/notebook/585ce9c4-b18c-4fcd-8bfa-887cfa6c372d)
+
+
 Here’s a **brief overview / title-page style outline** of this session so far. You can treat this as the front matter or orientation page for the project:
 
 ---
