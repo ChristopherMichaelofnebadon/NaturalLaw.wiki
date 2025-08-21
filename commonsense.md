@@ -1,3 +1,5 @@
+[MINUTES](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/common-sense-minutes)
+
 go to the page to see links of stories
 
 links to good channels
