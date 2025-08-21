@@ -5,3 +5,7 @@
 3. [God's Law - The Natural King vs King Charles "Law" - The Artificial King.](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/NaturalVSArtifical_king)
 
 [how it all broke](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/HIAB)
+
+
+
+[commonsense](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/commonsense)
