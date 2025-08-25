@@ -9,3 +9,5 @@
 
 
 [commonsense](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/commonsense)
+
+[tommy](https://drive.google.com/file/d/1J3XJI5uhJsrRKFqNDb_hXkHXaEbDjxUC/view?usp=drive_link)
