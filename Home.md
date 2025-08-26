@@ -15,7 +15,7 @@ Click on links below on on the side nav.
 
 [Calendar](https://calendar.google.com/calendar/u/0/r/month/2025/10/1?cid=MjA2ZGZkNmNkNWY0NTdiMDE2OWYxODg0ZWU4NzdkNzNjMTZhYTQ2NTg0OThjNjRkMWUyYjY4OTQ5Yzk5ZTJmNkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
 
-[THE PLAN](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/NLPlan)
+[THE Infrastructure and Collaboration PLAN](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/NLPlan)
 
 [Go to the Website REPO](https://christophermichaelofnebadon.github.io/NaturalLaw/)
 
