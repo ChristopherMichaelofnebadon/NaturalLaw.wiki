@@ -2,7 +2,7 @@ Welcome to the Natural Law wiki!   A portal/hub to link out from.
 
 Try making a page, or uploading a file.  I (Chris) am available to discuss the "how to" of it all.
 
-
+aasdfsdafsdafsadf
 
 This is my starting point, other people can have similar starting points...
 
