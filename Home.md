@@ -23,3 +23,6 @@ Click on links below on on the side nav.
 
 
 [Adiepage](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/adie-adiehome)
+
+
+[sound file publications](https://drive.google.com/drive/u/0/folders/1bxjyjyB1W5y_fE6aKMOsOWbf2w2FvtSC)
