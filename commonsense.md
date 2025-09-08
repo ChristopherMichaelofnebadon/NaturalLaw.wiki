@@ -8,7 +8,7 @@ links to good channels
 how to guide for getting laptop setup to collaborate
 
 
-
+[community](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/commonsense%E2%80%90community)
 
 
 
