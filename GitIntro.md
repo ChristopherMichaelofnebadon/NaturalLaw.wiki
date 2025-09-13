@@ -1,4 +1,4 @@
-GitHub – Team Use
+GitHub – Team Use, explanation , definitions 
 
 * Wiki (a website ):
   * Place to write and store notes(make webpages)
@@ -13,7 +13,6 @@ GitHub – Team Use
     * Example: Like a whiteboard with sticky notes showing what tasks are “To Do,” “Doing,” and “Done”—so everyone sees what’s happening.
 
 * Storage (repo):
-  * *Example:* Like Dropbox or Google Drive, but smarter—saves every version of a file, so if someone messes up, you can go back.
   * Keeps files in one place
   * Saves older versions automatically
   * Everyone works from the same copy
