@@ -4,7 +4,7 @@ GitHub – Team Use
   * Place to write and store notes(make webpages)
   * Everyone(who has permission) can read and update it
   * Keeps important info in one spot 
- * *Example:* Like a shared Google Doc where the team writes instructions, meeting notes, or how-to guides—everyone can update it.
+     *Example:* Like a shared Google Doc where the team writes instructions, meeting notes, or how-to guides—everyone can update it.
 
 * Board (like sticky notes):
   * *Example:* Like a whiteboard with sticky notes showing what tasks are “To Do,” “Doing,” and “Done”—so everyone sees what’s happening.
