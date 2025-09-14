@@ -1,4 +1,8 @@
 GitHub – Team Use, explanation , definitions 
+LINKS  
+[Go to the Website REPO](https://christophermichaelofnebadon.github.io/NaturalLaw/)
+[Check out the task board](https://github.com/users/ChristopherMichaelofnebadon/projects/2)
+
 
 * Wiki (a website ):
   * Place to write and store notes(make webpages)
