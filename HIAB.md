@@ -6,7 +6,7 @@ how it all broke -
 
 the proposal
 
--[Analysis](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/hiab-analysis)
+-[Analysis](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/hiab%E2%80%90analysis)
 
 -[Education](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/hiab-education)
 
