@@ -5,7 +5,13 @@ links to my projects
 
 [Death by a 1000 cuts - Notice of NB's & Canada's corrupted justice system.](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/1000_cuts)
 
+
+***
+
+[GIT intro ](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/GitIntro)
+
 [text](url)
+
 [text](url)
-[text](url)
+
 [text](url)
