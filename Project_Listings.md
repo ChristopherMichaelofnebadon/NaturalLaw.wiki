@@ -16,8 +16,15 @@ perhaps a sorting by person or category
 
 [commonsense committee](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/commonsense)
 
+
+[chris](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/Chrisw)
+
 [tommy](https://drive.google.com/file/d/1J3XJI5uhJsrRKFqNDb_hXkHXaEbDjxUC/view?usp=drive_link)
+
+
 [alain](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/Alain)
+
+
 [Adiepage](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/adie-adiehome)
 
 
