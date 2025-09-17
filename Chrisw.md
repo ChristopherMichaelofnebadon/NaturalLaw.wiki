@@ -10,7 +10,7 @@ links to my projects
 
 [GIT intro ](https://github.com/ChristopherMichaelofnebadon/NaturalLaw/wiki/GitIntro)
 
-[text](url)
+[SNB WIKI](https://github.com/ChristopherMichaelofnebadon/SNB/wiki)
 
 [text](url)
 
