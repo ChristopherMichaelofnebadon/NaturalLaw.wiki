@@ -1,4 +1,4 @@
-how it all broke - 
+how it all broke - [snb wiki](https://github.com/ChristopherMichaelofnebadon/SNB/wiki)
 
 
 
