@@ -1,4 +1,12 @@
-how it all broke - [snb wiki](https://github.com/ChristopherMichaelofnebadon/SNB/wiki)
+How it all broke -  An analysis on how the government is very broken....
+
+and we all know it.
+
+Government transformation initiative 
+
+I decided to make a separate site for this  for compartmentalization.
+
+[SNB wiki](https://github.com/ChristopherMichaelofnebadon/SNB/wiki)
 
 
 
